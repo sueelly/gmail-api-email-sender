@@ -1,0 +1,13 @@
+[
+  {
+    "name": "local-gmail-test",
+    "messages": [
+      {
+        "from": "f.m.alqpzm@gmail.com",
+        "to": "f.m.alqpzm@gmail.com",
+        "subject": "Gmail API local test",
+        "text": "This is a local Gmail API send test from the Java batch sender."
+      }
+    ]
+  }
+]
